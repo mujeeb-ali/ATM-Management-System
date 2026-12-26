@@ -1,6 +1,20 @@
+<img src=".github/readme-banner.svg" width="100%" alt="ATM Management · Java, Swing, MySQL">
+
 # ATM Management System
 
 A Java Swing desktop project that models account registration and ATM transactions with MySQL. Use a local test database and fictional account details.
+
+## How the desktop app connects
+
+After signing in with test data, open the balance enquiry screen. Follow the database call through `Connect.java` to see where the displayed balance comes from.
+
+```mermaid
+flowchart LR
+A[Login screen] --> B[Transactions menu]
+B --> C[Balance enquiry]
+C --> D[JDBC connection]
+D --> E[(MySQL)]
+```
 
 ## Open the project
 
